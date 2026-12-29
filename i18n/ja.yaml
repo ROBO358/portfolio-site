@@ -1,0 +1,11 @@
+# Keys missing from themes/blowfish/i18n/ja.yaml. Drop a key once the theme ships it.
+error:
+  404_home: "トップページへ戻る"
+
+nav:
+  close_menu: "メニューを閉じる"
+  main_menu: "メインメニュー"
+  mobile_menu: "モバイルメニュー"
+
+sharing:
+  mastodon: "Mastodonに投稿する"
