@@ -1,6 +1,6 @@
 disabled = false
-languageCode = "ja"
-languageName = "Japanese"
+locale = "ja"
+label = "Japanese"
 weight = 1
 title = "Tsuru-Portfolio"
 
