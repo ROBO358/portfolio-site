@@ -1,0 +1,31 @@
+{
+  "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+  "extends": ["local>ROBO358/renovate-config"],
+  "git-submodules": {
+    "enabled": true
+  },
+  "customManagers": [
+    {
+      "customType": "regex",
+      "description": "Hugo version used by Netlify",
+      "managerFilePatterns": ["/^netlify\\.toml$/"],
+      "matchStrings": ["HUGO_VERSION = \"(?<currentValue>[^\"]+)\""],
+      "datasourceTemplate": "github-releases",
+      "depNameTemplate": "gohugoio/hugo",
+      "extractVersionTemplate": "^v(?<version>.+)$"
+    }
+  ],
+  "packageRules": [
+    {
+      "description": "Blowfish releases often need a newer Hugo, so update both in one pull request",
+      "matchDepNames": ["gohugoio/hugo", "themes/blowfish"],
+      "groupName": "Hugo and Blowfish"
+    },
+    {
+      "description": "Submodule tags carry no release date, so the 7-day wait would hold the theme forever",
+      "matchDepNames": ["themes/blowfish"],
+      "minimumReleaseAge": null,
+      "prBodyNotes": ["Blowfish: no 7-day wait applies, so check the upstream release date before merging."]
+    }
+  ]
+}
