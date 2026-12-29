@@ -8,7 +8,7 @@
 
 ## Local run
 
-Hugoが必要。インストール方法は [公式ドキュメント](https://gohugo.io/installation/) を参照
+Hugo 0.169.0以上が必要。インストール方法は [公式ドキュメント](https://gohugo.io/installation/) を参照
 
 ```bash
 git clone --recurse-submodules https://github.com/ROBO358/portfolio-site.git
